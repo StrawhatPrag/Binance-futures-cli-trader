@@ -40,7 +40,6 @@ BINANCE_SECRET_KEY=your_secret_key_here
 To install the required libraries (`python-binance` and `requests`), initialize your workspace and run:
 
 ```bash
-cd trading-bot
 pip install -r requirements.txt
 ```
 
